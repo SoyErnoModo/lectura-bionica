@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="lectura-bionica cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#008859"/>
+      <stop offset="1" stop-color="#00633f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.22" r="0.45">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <!-- Faint dotted grid for "page" texture -->
+  <g fill="#ffffff" opacity="0.06">
+    <circle cx="40" cy="40" r="2"/>
+    <circle cx="120" cy="40" r="2"/>
+    <circle cx="200" cy="40" r="2"/>
+    <circle cx="40" cy="120" r="2"/>
+    <circle cx="120" cy="120" r="2"/>
+    <circle cx="200" cy="120" r="2"/>
+    <circle cx="40" cy="200" r="2"/>
+    <circle cx="120" cy="200" r="2"/>
+    <circle cx="200" cy="200" r="2"/>
+    <circle cx="40" cy="280" r="2"/>
+    <circle cx="120" cy="280" r="2"/>
+    <circle cx="200" cy="280" r="2"/>
+  </g>
+
+  <!-- Reading sheet card with sample bionic text -->
+  <g>
+    <rect x="80" y="370" width="900" height="210" rx="22" fill="#ffffff"/>
+
+    <!-- Line 1: "El cerebro completa la palabra desde el ancla visual." -->
+    <!-- Bold prefix in solid green, suffix in light green -->
+    <!-- "El" 2 letters → no bold -->
+    <text x="108" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">El</text>
+    <text x="148" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">cere</text>
+    <text x="218" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">bro</text>
+    <text x="278" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">comp</text>
+    <text x="362" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">leta</text>
+    <text x="432" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">la</text>
+    <text x="466" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">pala</text>
+    <text x="536" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">bra</text>
+    <text x="596" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">des</text>
+    <text x="648" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">de</text>
+    <text x="690" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">el</text>
+    <text x="724" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">an</text>
+    <text x="760" y="416" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">cla.</text>
+
+    <!-- Line 2: "Lectura asistida sin cambiar el sentido." -->
+    <text x="108" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">Lect</text>
+    <text x="180" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">ura</text>
+    <text x="240" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">asis</text>
+    <text x="300" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">tida</text>
+    <text x="372" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">sin</text>
+    <text x="422" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">cam</text>
+    <text x="474" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">biar</text>
+    <text x="538" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">el</text>
+    <text x="572" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">senti</text>
+    <text x="660" y="466" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">do.</text>
+
+    <!-- Line 3: shorter, for rhythm -->
+    <text x="108" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">WCAG</text>
+    <text x="195" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">2.2</text>
+    <text x="248" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">AA.</text>
+    <text x="313" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">Idem</text>
+    <text x="389" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">potente.</text>
+    <text x="528" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">Pyt</text>
+    <text x="576" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" fill="#008859" opacity="0.6">hon</text>
+    <text x="638" y="516" font-family="'Red Hat Display', system-ui, sans-serif" font-size="26" font-weight="800" fill="#008859">3.11+.</text>
+
+    <!-- Bottom accent bar -->
+    <rect x="108" y="548" width="60" height="6" rx="3" fill="#008859"/>
+  </g>
+
+  <!-- M MODO-style mark top-right -->
+  <g transform="translate(1120,60)">
+    <rect width="100" height="100" rx="22" fill="#ffffff"/>
+    <text x="50" y="76" font-family="Quicksand, sans-serif" font-weight="700" font-size="68" fill="#008859" text-anchor="middle" letter-spacing="-0.06em">M</text>
+  </g>
+
+  <!-- Title -->
+  <text x="80" y="200" font-family="Quicksand, 'Red Hat Display', sans-serif" font-weight="700" font-size="96" fill="#ffffff" letter-spacing="-0.03em">lectura-bionica</text>
+
+  <!-- Subtitle line 1 -->
+  <text x="80" y="260" font-family="'Red Hat Display', system-ui, sans-serif" font-weight="500" font-size="34" fill="#ffffff" opacity="0.92">Lectura asistida para TDAH y dislexia.</text>
+  <!-- Subtitle line 2 -->
+  <text x="80" y="304" font-family="'Red Hat Display', system-ui, sans-serif" font-weight="500" font-size="34" fill="#ffffff" opacity="0.78">Bionic reading, WCAG 2.2 AA.</text>
+
+  <!-- Footer tag -->
+  <text x="80" y="618" font-family="'Red Hat Display', system-ui, sans-serif" font-weight="600" font-size="20" fill="#ffffff" opacity="0.7">soyernomodo · skill para Claude Code</text>
+</svg>
